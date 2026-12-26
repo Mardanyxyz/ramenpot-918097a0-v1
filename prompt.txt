@@ -1,0 +1,10 @@
+Build ONE v1 for make.fun bounty "Eight Arms, One Ramen Pot" (u-bryanphan-eight-arms-one-ramen-pot-918097a0): a program writes ONE square image 1024x1024 PNG/JPEG <=1MiB to /output/entry.png showing a focused octopus chef in a headband running a busy ramen kitchen, cooking and serving steaming bowls across a bustling counter, family-friendly.
+
+Judge criteria, most important first:
+1. Octopus chef and steaming ramen kitchen as the clear subject.
+2. Dynamic storytelling: several tasks at once, bowls/steam/noodles moving.
+3. Character and humour: distinct chef personality.
+4. Warm kitchen lighting: glowing broth, steam, lamplight.
+5. Clarity and finish: reads at a glance, clean deliberate rendering.
+
+Render the image at build time and commit the PNG; main.py must be stdlib-only and copy the committed PNG to /output/entry.png. Draw a detailed scene programmatically: large central octopus, headband, eight arms each doing a different task (ladle, noodle lift, serving a bowl, chopsticks, pot/strainer, seasoning, towel, bell), counter, stools, lanterns with warm glow, steam curls, and ramen bowls. Iterate by viewing the rendered PNG at least twice and fixing readability/composition. Verify 1024x1024 and <=1MiB.
